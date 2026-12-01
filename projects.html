@@ -1,0 +1,200 @@
+<!-- DEVELOPER: Adreanna Danao, IS117-001, Fall 2026 -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Adreanna Danao</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="Styles/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg site-navbar">
+        <div class="container">
+            <a class="navbar-brand" href="home.html">Adreanna Danao</a>
+
+            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="projects.html" id="projectsDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false" aria-current="page">
+                            Projects
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="projectsDropdown">
+                            <li><a class="dropdown-item" href="projects.html">All Projects</a></li>
+                            <li><a class="dropdown-item" href="unity-projects.html">Unity Projects</a></li>
+                            <li><a class="dropdown-item" href="other-projects.html">Other Projects</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="resume.html">Resume</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Page Introduction -->
+        <section class="container py-5">
+            <div class="text-center mb-5">
+                <h1 class="display-5 fw-bold">My Projects</h1>
+
+                <p class="lead mt-3">
+                    This portfolio highlights my experience developing games,
+                    experimenting with interactive systems, and exploring
+                    different approaches to game programming.
+                </p>
+
+                <p class="text-secondary">
+                    My work includes academic projects, game modifications,
+                    and independent projects at various stages of development.
+                    Browse the categories below to explore my work.
+                </p>
+            </div>
+
+            <!-- Project Categories -->
+            <div class="row g-4 justify-content-center">
+
+                <!-- Unity Projects Card -->
+                <div class="col-lg-6">
+                    <div class="card h-100 shadow-sm">
+                        <img src="Images/Spirit-of-the-Grove/RPG 2.png" class="card-img-top"
+                            alt="Gameplay screenshot from Spirit of the Grove, a Unity game project" loading="lazy"
+                            style="height: 280px; object-fit: cover;">
+
+                        <div class="card-body p-4">
+                            <h2 class="card-title h3">Unity Projects</h2>
+
+                            <p class="card-text">
+                                Explore projects developed using Unity, including
+                                coursework and independent game development.
+                                These projects feature gameplay mechanics,
+                                programming systems, player interactions,
+                                and experimental ideas.
+                            </p>
+
+                            <ul class="mb-4">
+                                <li>Spirit of the Grove</li>
+                                <li>Roll a Ball Mod</li>
+                                <li>Behind the Mask</li>
+                                <li>Pantheon – Royal Guardstown</li>
+                                <li>MaskBound (Work in Progress)</li>
+                            </ul>
+
+                            <a href="unity-projects.html" class="btn btn-primary">
+                                Explore Unity Projects
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Other Projects Card -->
+                <div class="col-lg-6">
+                    <div class="card h-100 shadow-sm">
+                        <img src="Images/Quake-4/Quake 1.png" class="card-img-top"
+                            alt="Gameplay screenshot from the Quake 4 mod The Binding of Isaac" loading="lazy"
+                            style="height: 280px; object-fit: cover;">
+
+                        <div class="card-body p-4">
+                            <h2 class="card-title h3">Other Projects</h2>
+
+                            <p class="card-text">
+                                Discover projects outside of Unity, including
+                                game modifications and larger independent
+                                development concepts. These projects reflect
+                                my interest in modifying existing games and
+                                creating original experiences.
+                            </p>
+
+                            <ul class="mb-4">
+                                <li>Quake 4 Mod – The Binding of Isaac</li>
+                                <li>Quake 2 Mod – The Binding of Isaac (In Development)</li>
+                                <li>Pokémon Eclipse &amp; Ember (Work in Progress)</li>
+                            </ul>
+
+                            <a href="other-projects.html" class="btn btn-primary">
+                                Explore Other Projects
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Closing Section -->
+        <section class="container pb-5">
+            <div class="text-center p-4 rounded-4" style="background-color: #EDE7F6;">
+
+                <h2 class="h3">More Than Just Games</h2>
+
+                <p class="mb-3">
+                    Each project gives me an opportunity to strengthen my
+                    programming skills, explore new mechanics, and learn
+                    more about the development process.
+                </p>
+
+                <a href="contact.html" class="btn btn-primary">
+                    Get in Touch
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer mt-auto">
+        <div class="container text-center">
+            <p class="mb-2">
+                &copy; 2026 Adreanna Danao. All Rights Reserved.
+            </p>
+
+            <p class="mb-0">
+                <a href="terms.html">Terms of Service</a>
+                <span class="mx-2">|</span>
+                <a href="privacy.html">Privacy Statement</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

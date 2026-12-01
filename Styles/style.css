@@ -1,0 +1,278 @@
+/* DEVELOPER: Adreanna Danao, IS117-001, Fall 2026 */
+
+/* =================================
+   1. Website Color Palette
+================================= */
+
+:root {
+    --navy: #263746;
+    --royal-purple: #6D45A6;
+    --vibrant-purple: #805AD5;
+    --soft-lavender: #B39DDB;
+    --pale-lavender: #EDE7F6;
+    --white: #FFFFFF;
+    --dark-text: #263746;
+    --slate-gray: #6B7780;
+}
+
+/* =================================
+   2. General Website Styling
+================================= */
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--white);
+    color: var(--dark-text);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* =================================
+   3. Headings
+================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--navy);
+    font-weight: 600;
+}
+
+/* =================================
+   4. Links
+================================= */
+
+a {
+    color: var(--royal-purple);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--vibrant-purple);
+}
+
+/* =================================
+   5. Buttons
+================================= */
+
+.btn-primary {
+    background-color: var(--royal-purple);
+    border-color: var(--royal-purple);
+}
+
+.btn-primary:hover {
+    background-color: var(--vibrant-purple);
+    border-color: var(--vibrant-purple);
+}
+
+/* =================================
+   6. Footer
+================================= */
+
+.site-footer {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 25px 0;
+    font-size: 0.9rem;
+}
+
+.site-footer a {
+    color: var(--soft-lavender);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.site-footer a:hover {
+    color: var(--white);
+    text-decoration: underline;
+}
+
+/* =================================
+   7. Navigation Bar
+================================= */
+
+.site-navbar {
+    background-color: var(--navy);
+    padding: 15px 0;
+}
+
+.site-navbar .navbar-brand {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: var(--white);
+}
+
+.site-navbar .nav-link {
+    color: var(--white);
+    font-weight: 500;
+    margin-left: 10px;
+}
+
+.site-navbar .nav-link:hover,
+.site-navbar .nav-link.active {
+    color: var(--soft-lavender);
+}
+
+.site-navbar .dropdown-menu {
+    background-color: var(--white);
+    border: 1px solid var(--pale-lavender);
+}
+
+.site-navbar .dropdown-item {
+    color: var(--navy);
+}
+
+.site-navbar .dropdown-item:hover {
+    background-color: var(--pale-lavender);
+    color: var(--royal-purple);
+}
+
+/* =================================
+   8. Sticky Footer Layout
+================================= */
+
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* =================================
+   9. Featured Project Cards
+================================= */
+
+.card {
+    border: 1px solid #EDE7F6;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(38, 55, 70, 0.15) !important;
+}
+
+.card-img-top {
+    width: 100%;
+    object-fit: cover;
+}
+
+.card-title {
+    color: var(--navy);
+}
+
+.card-text {
+    color: var(--slate-gray);
+}
+
+/* =================================
+   10. Resume PDF Previews
+================================= */
+
+.resume-section {
+    margin-bottom: 60px;
+}
+
+.resume-preview {
+    width: 100%;
+    height: 850px;
+    border: 1px solid var(--soft-lavender);
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #F5F5F5;
+    box-shadow: 0 4px 12px rgba(38, 55, 70, 0.10);
+}
+
+.resume-preview iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Smaller PDF previews on mobile */
+@media (max-width: 768px) {
+    .resume-preview {
+        height: 600px;
+    }
+}
+
+/* =================================
+   11. Project Sections
+================================= */
+
+.project-section {
+    border: 1px solid var(--pale-lavender);
+    border-radius: 16px;
+}
+
+.project-main-image {
+    width: 100%;
+    max-height: 380px;
+    object-fit: cover;
+}
+
+.project-gallery-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.project-video {
+    display: block;
+    max-height: 500px;
+    background-color: #000000;
+}
+
+.project-section h2 {
+    margin-bottom: 12px;
+}
+
+.project-section ul {
+    padding-left: 22px;
+}
+
+.project-section li {
+    margin-bottom: 6px;
+}
+
+/* =================================
+   12. Other Project Placeholder Panels
+================================= */
+
+.project-placeholder {
+    min-height: 280px;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #263746, #6D45A6);
+    color: var(--white);
+    border-radius: 12px;
+}
+
+.project-placeholder h3 {
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+}
+
+.project-placeholder p {
+    color: var(--soft-lavender);
+    font-size: 1.1rem;
+}
