@@ -9,6 +9,7 @@ The portfolio showcases my game development projects, programming experience, te
 ## Technologies
 - HTML
 - CSS
+- JavaScript
 - Bootstrap
 
 ## Author
